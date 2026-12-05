@@ -8,8 +8,8 @@ This talk explores when a retrieval-augmented system has enough evidence to answ
 
 | Event details | |
 | --- | --- |
-| **Date and time** | Monday, December 14, 2026, 11:00 a.m.–noon (local time) |
-| **Venue** | Department of Computer Software Engineering, University of Isfahan |
+| **Date and time** | Monday, December 14, 2026, 10:00–11:00 a.m. (local time) |
+| **Venue** | Third floor, Dr. Baraani Hall, Department of Computer Software Engineering, University of Isfahan |
 | **Admission** | Open to everyone. No reservation required. |
 
 The website is available in English and Persian and includes venue details, speaker profiles, and the interactive demo.
