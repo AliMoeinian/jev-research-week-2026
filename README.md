@@ -1,19 +1,19 @@
-# JEV در هفتهٔ پژوهش دانشگاه اصفهان
+# JEV at University of Isfahan Research Week 2026
 
-**JEV چیست و چه کاربردهایی دارد؟**
+**What is JEV, and what are its applications?**
 
-این ارائه بررسی می‌کند که یک سامانهٔ مبتنی بر بازیابی اطلاعات چه زمانی می‌تواند به یک پرسش پاسخ دهد و چه زمانی باید دنبال شواهد بیشتری بگردد. در دموی تعاملی سایت می‌توانید ببینید که یک اطلاعیهٔ به‌روز، یک اطلاعیهٔ قدیمی یا دو تاریخ متناقض چگونه تصمیم سامانه را تغییر می‌دهند.
+This talk explores when a retrieval-augmented system has enough evidence to answer a question and when it should look for more. Try the interactive demo to see how a current notice, an outdated notice, or conflicting deadlines can change the system's decision.
 
-[**مشاهدهٔ وب‌سایت ارائه ↗**](https://alimoeinian.github.io/jev-research-week-2026/)
+[**Visit the event website ↗**](https://alimoeinian.github.io/jev-research-week-2026/)
 
-| برنامه | جزئیات |
+| Event details | |
 | --- | --- |
-| زمان | دوشنبه ۲۳ آذر ۱۴۰۵ (۱۴ دسامبر ۲۰۲۶)، ساعت ۱۱ تا ۱۲ |
-| مکان | دانشگاه اصفهان، گروه مهندسی نرم‌افزار |
-| حضور | آزاد و بدون نیاز به رزرو |
+| **Date and time** | Monday, December 14, 2026, 11:00 a.m.–noon (local time) |
+| **Venue** | Department of Computer Software Engineering, University of Isfahan |
+| **Admission** | Open to everyone. No reservation required. |
 
-وب‌سایت به فارسی و انگلیسی در دسترس است و اطلاعات محل برگزاری، معرفی ارائه‌دهندگان و دموی تعاملی را در بر دارد.
+The website is available in English and Persian and includes venue details, speaker profiles, and the interactive demo.
 
-## اجرای محلی
+## Run locally
 
-فایل [`index.html`](index.html) را مستقیماً در مرورگر باز کنید. برای اجرا به نصب ابزار یا مرحلهٔ ساخت نیازی نیست.
+Open [`index.html`](index.html) in your browser. No installation or build step is required.
