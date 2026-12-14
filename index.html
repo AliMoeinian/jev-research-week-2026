@@ -371,6 +371,37 @@
     .countdown-unit span:last-child { color: #c8ccef; font-size: .72rem; }
 
     .attendance-note { margin: 12px 0 0; color: #d0d4ff; font-size: .82rem; }
+      .session-recap {
+      margin: 1.4rem auto 0;
+      padding: 1.4rem 1rem 1.15rem;
+      max-width: 32rem;
+      border-radius: 18px;
+      background: radial-gradient(circle at 10% 20%, #e4faf5, transparent 48%), linear-gradient(125deg,#f1f5ff,#f1ebff);
+      border: 1px dashed #b9b1de;
+    }
+    .session-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .2rem .9rem;
+      border: 2px solid currentColor;
+      border-radius: .5rem;
+      color: #106451;
+      transform: rotate(-3deg);
+      font-size: 1.12rem;
+      line-height: 1.5;
+    }
+    .session-recap p { margin: 1rem 0 .85rem; font-size: .95rem; color: #393656; }
+    .session-recap a {
+      display: inline-block;
+      padding: .65rem 1.2rem;
+      background: #322069;
+      color: white;
+      font-size: .9rem;
+      font-weight: 600;
+      border-radius: 2rem;
+    }
+    .session-recap a:hover { background: #5634ab; }
   </style>
 </head>
 <body class="poster-bg min-h-screen antialiased selection:bg-violet-500/30 selection:text-white">
@@ -558,14 +589,10 @@
                     <span data-i18n="venue_time">10:00 – 11:00</span>
                   </span>
                 </div>
-            <div class="mx-auto mt-5 max-w-md">
-              <label for="sessionUrl" class="block text-sm font-semibold" data-i18n="session_link">Session link</label>
-              <input id="sessionUrl" dir="ltr" type="text" readonly value="https://calendar.app.google/pffvQgmrrXQyJDZ19" class="mt-2 w-full rounded-xl border border-violet-200 bg-slate-50 px-3 py-2 text-sm text-[#14194a] focus:outline-none focus:ring-2 focus:ring-violet-500">
-              <div class="mt-3 flex flex-wrap justify-center gap-2">
-                <a id="sessionJoin" href="https://calendar.app.google/pffvQgmrrXQyJDZ19" target="_blank" rel="noopener noreferrer" class="rounded-full bg-[#14194a] px-4 py-2 text-sm font-semibold text-white hover:bg-violet-700 transition" data-i18n="btn_join">Open original session link</a>
-                <button id="copySessionLink" type="button" class="rounded-full border border-violet-200 bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700 hover:bg-violet-100 transition" data-i18n="btn_copy">Copy link</button>
-              </div>
-              <p id="copySessionStatus" class="mt-2 min-h-5 text-sm text-slate-700" role="status"></p>
+            <div class="session-recap">
+              <strong class="session-stamp"><span aria-hidden="true">✓</span><span data-i18n="session_done">Session completed</span></strong>
+              <p data-i18n="session_closed">The session link is no longer active.</p>
+              <a href="#archive" data-i18n="archive_jump">View slides and session screenshots</a>
             </div>
           </div>
         </div>
@@ -780,11 +807,8 @@
         venue_room: "Dr. Baraani Hall (Virtual)",
         venue_date: "Dec 14 2026",
         venue_time: "10:00 – 11:00",
-        session_link: "Session link",
-        btn_join: "Open original session link",
-        btn_copy: "Copy link",
-        copy_success: "Link copied.",
-        copy_manual: "Link selected. Use your device’s copy command.",
+        session_done: "Session completed",
+        session_closed: "The session link is no longer active.",
         speakers_kicker: "Presenters",
         speakers_title: "Presenting Team",
         sp1_name: "Ali Moeinian",
@@ -851,11 +875,8 @@
         venue_room: "تالار دکتر براآنی (مجازی)",
         venue_date: "23 آذر 1405",
         venue_time: "ساعت ۱۰ الی ۱۱",
-        session_link: "لینک جلسه",
-        btn_join: "باز کردن لینک اصلی جلسه",
-        btn_copy: "کپی لینک",
-        copy_success: "لینک کپی شد.",
-        copy_manual: "لینک انتخاب شد. از گزینهٔ کپی دستگاه استفاده کنید.",
+        session_done: "برگزار شد",
+        session_closed: "لینک ورود به جلسه دیگر فعال نیست.",
         speakers_kicker: "ارائه‌دهندگان",
         speakers_title: "تیم ارائه",
         sp1_name: "علی معینیان",
@@ -1144,22 +1165,6 @@
         jevRig.style.animation = "jevFloat3D 7s ease-in-out infinite";
       });
     }
-
-    const sessionUrl = document.getElementById("sessionUrl");
-    const copyStatus = document.getElementById("copySessionStatus");
-
-    document.getElementById("copySessionLink").addEventListener("click", async () => {
-      let message = "copy_success";
-      try {
-        await navigator.clipboard.writeText(sessionUrl.value);
-      } catch {
-        sessionUrl.focus();
-        sessionUrl.select();
-        message = "copy_manual";
-      }
-      copyStatus.dataset.i18n = message;
-      copyStatus.textContent = translations[currentLang][message];
-    });
 
     // =========================================================================
     // 3. ARCHIVE TABS

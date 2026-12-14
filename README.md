@@ -10,8 +10,7 @@ This talk explores when a retrieval-augmented system has enough evidence to answ
 | --- | --- |
 | **Date and time** | Monday, December 14, 2026, 10:00–11:00 a.m. (local time) |
 | **Venue** | Dr. Baraani Hall (Virtual) |
-| **Session link** | [Open the online session link](https://calendar.app.google/pffvQgmrrXQyJDZ19) |
-| **Admission** | Open to everyone. No reservation required. |
+| **Status** | Session completed. The session link is no longer active. |
 
 The website is available in English and Persian and includes venue details, speaker profiles, and the interactive demo.
 
